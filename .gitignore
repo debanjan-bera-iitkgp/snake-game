@@ -1,0 +1,43 @@
+# Build directories
+build/
+cmake-build-*/
+bin/
+obj/
+
+# Compiled files
+*.o
+*.obj
+*.exe
+*.out
+*.app
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+CMakeUserPresets.json
+*.cmake
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# OS
+Thumbs.db
+.DS_Store
+
+# High score file
+highscore.txt
+
+# Docker
+*.log
+*.pid
+
+# Backup files
+*.bak
+*.tmp

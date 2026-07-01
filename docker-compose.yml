@@ -1,0 +1,8 @@
+version: '3.8'
+
+services:
+  snake:
+    build: .
+    container_name: snake-game
+    stdin_open: true
+    tty: true
